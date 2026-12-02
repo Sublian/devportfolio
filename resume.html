@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Gonzalez — Data Engineer</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    line-height: 1.32;
+    color: #1b1f27;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: #1b1f27; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .header {
+    border-bottom: 2px solid #111318;
+    padding-bottom: 6px;
+    margin-bottom: 7px;
+  }
+  .name {
+    font-size: 19pt;
+    font-weight: 700;
+    letter-spacing: .4px;
+    line-height: 1.05;
+    color: #111318;
+  }
+  .headline {
+    font-size: 9.6pt;
+    font-weight: 600;
+    color: #d63031;
+    margin-top: 2px;
+  }
+  .contact {
+    font-size: 8.3pt;
+    color: #3f4652;
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+  .contact a { color: #3f4652; }
+  .contact .sep { color: #9aa0a8; padding: 0 3px; }
+
+  section { margin-top: 8px; }
+  h2 {
+    font-size: 8.8pt;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #111318;
+    margin: 0 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #d7d1c9;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  h2 span { color: #d63031; }
+
+  .profile { text-align: justify; }
+  .profile strong { color: #111318; }
+
+  ul { margin: 0; padding-left: 13px; }
+  li { margin-bottom: 1.8px; }
+  li strong { color: #111318; }
+
+  .achievements li strong { color: #2e7d32; }
+
+  .job { margin-bottom: 6px; page-break-inside: avoid; }
+  .job-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .job-title { font-size: 9.5pt; font-weight: 700; }
+  .job-company { font-weight: 600; color: #3f4652; }
+  .job-date { font-size: 8.3pt; color: #6b7280; white-space: nowrap; }
+  .job-sub { font-size: 8.4pt; color: #6b7280; margin: 1px 0 2px; }
+  .stack { font-size: 8pt; color: #6b7280; margin-top: 2px; }
+  .stack b { color: #3f4652; }
+
+  .project { margin-bottom: 4px; page-break-inside: avoid; }
+  .project-title { font-weight: 700; }
+  .project-title a { color: #d63031; }
+  .project p { margin: 1px 0 0; }
+
+  .skill { margin-bottom: 2.2px; }
+  .skill-label { font-weight: 700; color: #111318; }
+
+  .edu { margin-bottom: 2px; }
+  .edu strong { color: #111318; }
+
+  .additional li { margin-bottom: 2px; }
+  .muted { color: #6b7280; }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="name">LUIS ANGEL GONZALEZ PEREIRA</div>
+  <div class="headline">Data Engineer · Python Backend | Apache Airflow · SQL · BigQuery · Salesforce/Aforza</div>
+  <div class="contact">
+    Lima, Perú <span class="sep">·</span> Open to Remote <span class="sep">·</span> +51 931 519 969 <span class="sep">·</span>
+    <a href="mailto:subliandev@gmail.com">subliandev@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/luisangelgp/">linkedin.com/in/luisangelgp</a> <span class="sep">·</span>
+    <a href="https://github.com/Sublian">github.com/Sublian</a> <span class="sep">·</span>
+    <a href="https://sublian.github.io/devportfolio/">sublian.github.io/devportfolio</a>
+  </div>
+</header>
+
+<section>
+  <h2>Profile <span>/</span></h2>
+  <p class="profile">
+    <strong>Data Engineer</strong> with 4+ years of production experience across data integration, telecom, healthcare and enterprise systems.
+    Currently at <strong>Novacomp</strong>, building <strong>Apache Airflow 3</strong> pipelines for <strong>Alicorp GTM 2.0</strong>:
+    Data Lake ↔ <strong>Aforza/Salesforce</strong> integrations, <strong>SAP/Odoo</strong> sources, <strong>Bulk API 2.0</strong> loads, data contracts,
+    and observable operations (DLQ, alerts, logging, fallbacks). Backend foundation in Python, Django and FastAPI, with a track record of
+    performance and data recovery: <strong>~170× invoicing throughput</strong>, <strong>50k call recordings recovered</strong>, and
+    <strong>30% storage reduction</strong>. B2 English (EFSet certified).
+  </p>
+</section>
+
+<section>
+  <h2>Key Achievements <span>/</span></h2>
+  <ul class="achievements">
+    <li><strong>Data integrations at scale:</strong> Airflow 3 DAGs for Alicorp GTM 2.0 across the Data Lake, Aforza/Salesforce, SAP and Odoo, with Bulk API 2.0, DLQ, alerts and fallbacks.</li>
+    <li><strong>~170× invoice throughput:</strong> Django async engine replaced Odoo's process — 50 invoices with QR codes in 35s vs. ~2 min each.</li>
+    <li><strong>50k recordings + 45 days recovered:</strong> Python/SFTP recovery suite with atomic checkpoints and mtime correction after a silent infrastructure incident.</li>
+    <li><strong>30% storage reduction:</strong> automated batch sanitization on the Five9 SFTP sync module.</li>
+    <li><strong>Test quality:</strong> 100% coverage on the production Django API at Fiberlux; 86% on Nexus OMS (91% on OrderService).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Experience <span>/</span></h2>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title">Data Engineer</span> <span class="job-company">— Novacomp</span></div>
+      <div class="job-date">Jul 2026 – Present</div>
+    </div>
+    <div class="job-sub">Alicorp GTM 2.0 · Data integration &amp; orchestration · Lima, Perú</div>
+    <ul>
+      <li>Design and maintain <strong>Apache Airflow 3</strong> DAGs, orchestrating data flows across the Data Lake, <strong>Aforza/Salesforce</strong>, SAP and Odoo using branching, TaskGroups and ShortCircuit patterns.</li>
+      <li>Build <strong>Data Lake ↔ Aforza/Salesforce</strong> integrations with <strong>Bulk API 2.0</strong>, pre-load validation and structured error handling.</li>
+      <li>Add <strong>DLQ, alerts, logging and fallbacks</strong> to make pipelines observable, idempotent and operable.</li>
+      <li>Analyze <strong>data contracts</strong>, business rules and system gaps with business, QA, ATF, Data and DevOps teams; document processes and technical decisions.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Python · SQL · Apache Airflow 3 · BigQuery · Azure Blob · Salesforce/Aforza · SAP · Odoo · Git · Pytest · Ruff</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title">Backend Developer &amp; Systems Analyst</span> <span class="job-company">— Fiberlux</span></div>
+      <div class="job-date">Apr 2025 – Jun 2026</div>
+    </div>
+    <div class="job-sub">ERP &amp; telecom systems · Odoo · Django · Performance &amp; architecture · Lima, Perú</div>
+    <ul>
+      <li>Built a standalone <strong>Django invoicing engine</strong> replacing Odoo's billing core — <strong>~170× throughput</strong> (50 invoices with QR codes in 35s) using 10 async workers, SUNAT/Nubefact API and email dispatch. 100% test coverage.</li>
+      <li>Re-architected <strong>Five9 SFTP sync</strong> from synchronous to multi-threaded async, eliminating company-wide ERP freezes; <strong>30% storage reduction</strong> via batch sanitization. Recovered <strong>50k recordings and 45 days of telephony data</strong> after a silent infrastructure incident.</li>
+      <li>Designed <strong>Multi-Executive Governance (EV)</strong> on Odoo's <strong>ir.rule</strong> framework — eliminated cross-team AccessErrors and reduced access resolution from 2–4 hours to 0 ms.</li>
+      <li>Led the phased <strong>Odoo v13 → Django migration</strong>: bridged 5 modules via flat tables and extracted 3 services to standalone Django microservices.</li>
+      <li>Mentored 3 interns on backend architecture, design patterns and testing; established SOLID and unit-testing standards.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Python · Django/DRF · Odoo v13 · PostgreSQL · Docker · Pytest · GitHub Actions</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title">Backend Developer &amp; Systems Analyst</span> <span class="job-company">— Clínica Santa Isabel</span></div>
+      <div class="job-date">Dec 2023 – Mar 2025</div>
+    </div>
+    <div class="job-sub">ERP &amp; healthcare systems · Django · FastAPI · Docker · Lima, Perú</div>
+    <ul>
+      <li>Built hospital records backend with <strong>FastAPI + Docker</strong> handling <strong>~1,000 new clinical records/day</strong> across Hospitalización, Emergencias, Quirófano and Neonatología.</li>
+      <li>Redesigned payroll with <strong>Django + Pandas</strong> — automated gratificaciones, CTS, vacaciones, utilidades and SUSALUD compliance reporting.</li>
+      <li>Optimized biometric shift management and PostgreSQL indexes for high-volume payroll and reporting queries.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Python · Django · FastAPI · Pandas · PostgreSQL · Docker</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-title">IT Support &amp; Python Automation Developer</span> <span class="job-company">— Mi Beatriz</span></div>
+      <div class="job-date">Jan 2022 – Nov 2023</div>
+    </div>
+    <div class="job-sub">Help desk &amp; logistics operations · Lima, Perú</div>
+    <ul>
+      <li>Built a logistics tracking system and automated internal reporting in Python, improving operational visibility by 30%.</li>
+      <li>Developed automation scripts to streamline repetitive workflows — the foundation for subsequent backend work.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Python · SQL · automation</div>
+  </div>
+</section>
+
+<section>
+  <h2>Projects <span>/</span></h2>
+
+  <div class="project">
+    <div class="project-title">Nexus OMS — Multi-Tenant SaaS Order Management Platform <a href="https://github.com/Sublian/nexus-oms-django">↗</a></div>
+    <p>Django/DRF platform with Clean/Hexagonal Architecture, DDD aggregates, tenant-scoped managers, FSM order lifecycle, Celery + Redis async, ADRs and CI/CD. 86% coverage (91% on OrderService).</p>
+    <div class="stack">Django · DRF · DDD · Clean Architecture · FSM · Celery · Redis · PostgreSQL (JSONB) · Docker · HTMX · Pytest</div>
+  </div>
+
+  <div class="project">
+    <div class="project-title">Five9 Recording Recovery Suite — 50k recordings &amp; 45-day CSV gap <a href="https://sublian.github.io/devportfolio/#cs-five9-recovery">↗</a></div>
+    <p>Three-script Python toolkit: cookie-session downloader with atomic checkpoints, SFTP pipeline with mtime correction, and an audit script that verifies presence without downloading. Recovered 50,000 recordings and 45 days of telephony data.</p>
+    <div class="stack">Python · Requests · BeautifulSoup4 · Fabric/Paramiko · SFTP · ETL · Atomic Checkpoint</div>
+  </div>
+
+  <div class="project">
+    <div class="project-title">Professional Django API Template — 100% Test Coverage <a href="https://github.com/Sublian/django-docker-postgres_basic">↗</a></div>
+    <p>Production-ready template: JWT auth with refresh rotation, RBAC (admin/staff/client), rate limiting and Docker. 60+ tests covering auth flows, endpoints and permissions.</p>
+    <div class="stack">Django · DRF · JWT · Docker · PostgreSQL · Pytest · Factory Boy · GitHub Actions</div>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Skills <span>/</span></h2>
+  <p class="skill"><span class="skill-label">Data Engineering:</span> Apache Airflow 3 (DAGs, Branching, TaskGroup, ShortCircuit), ETL/ELT, Data Contracts, BigQuery, Azure Blob, Salesforce/Aforza, Bulk API 2.0, SAP, Odoo, DLQ, idempotency, observability.</p>
+  <p class="skill"><span class="skill-label">Languages:</span> Python (advanced), SQL, Bash.</p>
+  <p class="skill"><span class="skill-label">Backend:</span> Django, Django REST Framework, FastAPI, Flask, Celery, REST API design.</p>
+  <p class="skill"><span class="skill-label">Databases:</span> PostgreSQL (JSONB, indexing, EXPLAIN ANALYZE), MongoDB, Redis, Django ORM, SQLAlchemy, Pandas, NumPy.</p>
+  <p class="skill"><span class="skill-label">Testing:</span> Pytest, Factory Boy, pytest-mock, unit/integration/contract tests, Ruff, TDD, coverage, Postman, OpenAPI/Swagger.</p>
+  <p class="skill"><span class="skill-label">DevOps:</span> Docker, Docker Compose, Linux, Git/GitHub, GitHub Actions (CI/CD), NGINX, AWS S3 (basic), uv.</p>
+  <p class="skill"><span class="skill-label">Architecture:</span> Clean/Hexagonal Architecture, DDD, FSM, Event-Driven Architecture, Repository Pattern, Dependency Injection, SOLID, microservices.</p>
+  <p class="skill"><span class="skill-label">Optimization:</span> cProfile, SnakeViz, structured logging, audit logs, query profiling, Redis caching, Python threading.</p>
+</section>
+
+<section>
+  <h2>Education <span>/</span></h2>
+  <p class="edu"><strong>B.Sc. Computer Science</strong> — Universidad de Oriente, Venezuela (2004 – 2014) · SUNEDU revalidated, Perú 2024.</p>
+</section>
+
+<section>
+  <h2>Additional <span>/</span></h2>
+  <ul class="additional">
+    <li><strong>Languages:</strong> Spanish (Native) · English B2 Upper-Intermediate (EFSet certified).</li>
+    <li><strong>Open Source:</strong> Active contributor and translator for <strong>python-docs-es</strong>, the official Spanish translation of Python documentation.</li>
+    <li><strong>Problem solving:</strong> HackerRank · Exercism.io.</li>
+    <li><strong>Continuous learning:</strong> Pytest Learning Lab (parametrization, fixtures, mocking, idempotent test design) — <a href="https://github.com/Sublian/pytest-learning-lab">github.com/Sublian/pytest-learning-lab</a>.</li>
+    <li><strong>Portfolio:</strong> <a href="https://sublian.github.io/devportfolio/">sublian.github.io/devportfolio</a>.</li>
+  </ul>
+</section>
+
+</body>
+</html>

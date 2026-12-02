@@ -1,1 +1,4 @@
 node_modules/
+
+# Local CV used as review input (the published CV is resume.pdf)
+cv-luis-gonzalez.pdf
